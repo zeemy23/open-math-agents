@@ -150,3 +150,5 @@ for name in verifica_parametro.py verifica_poligono.py; do
 done
 PYTHONPATH="$checker_dir" python3 check_fibres.py
 ```
+
+The uniform midpoint inequality for any finite collection of the parabolic bumps in the endpoint argument is also checked in Lean. The bound is independent of the number of intervals. [Finite bump inequality](FiniteBumps.lean)

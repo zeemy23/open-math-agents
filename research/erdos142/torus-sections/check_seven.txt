@@ -1,0 +1,6 @@
+Pollak's 19-point witness: passed midpoint-only peeling
+GL(2,7) matrices: 2016
+Five-pair omission masks: 42504
+Omission-mask orbits: 56
+Sign assignments tested: 29360128
+Reducible 20-point sets: 0
